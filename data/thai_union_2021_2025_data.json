@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "course_code": "MGT33267",
+    "course_name_th": "การวิเคราะห์ธุรกิจเพื่อการตัดสินใจเชิงกลยุทธ์",
+    "project_title": "Business Insight to Strategic Action: กรณีศึกษา บมจ. ไทยยูเนี่ยน กรุ๊ป (TU)",
+    "company_name_th": "บริษัท ไทยยูเนี่ยน กรุ๊ป จำกัด (มหาชน)",
+    "company_name_en": "Thai Union Group Public Company Limited",
+    "ticker": "SET: TU",
+    "group_name": "กลุ่มไดโนปาร์ค",
+    "deadline": "28 พฤศจิกายน 2569 เวลา 23:59 น.",
+    "members": [
+      { "order": 1, "id": "67137480", "name": "วิชญาพร อาภาวุฒิภาคย์", "role": "ภาพรวมธุรกิจ, 3+ Pain Points & ปัญหาหลัก" },
+      { "order": 2, "id": "68040402", "name": "ณชาศิลป์ นาเคณฑ์", "role": "ข้อมูลจริง 5 ปี & การวิเคราะห์ด้วยกราฟ 3+ รูปแบบ" },
+      { "order": 3, "id": "67135853", "name": "พัชรพร ทองเฟื่อง", "role": "วิเคราะห์เชิงกลยุทธ์ SWOT & ประเมินความเสี่ยง 2 สถานการณ์" },
+      { "order": 4, "id": "68063361", "name": "วัชรปกรณ์ โพธิ์พา", "role": "Business Dashboard (4 KPI) & ข้อเสนอแนะ 2 ทางเลือกกลยุทธ์" }
+    ],
+    "sources": [
+      "Thai Union Group PCL — Form 56-1 One Report & Consolidated Financial Statements (FY2021–FY2025), SET / thaiunion.com",
+      "Thai Union Group PCL — Management Discussion and Analysis (MD&A) FY2023–FY2025 & Strategy 2030 Announcement (Nov 2024)",
+      "Thai Union Investor Relations — Monthly Raw Material Price (Skipjack Tuna, Bangkok Landings WPO, 2021–2025)",
+      "i-Tail Corporation PCL (SET: ITC) — Annual Financial Highlights FY2023–FY2025"
+    ]
+  },
+  "financials_5y": [
+    {
+      "year_ad": 2021,
+      "year_be": 2564,
+      "sales_mthb": 141048,
+      "gross_profit_mthb": 25727,
+      "gpm_pct": 18.2,
+      "reported_net_profit_mthb": 8013,
+      "adjusted_net_profit_mthb": 8013,
+      "skipjack_avg_usd_ton": 1410,
+      "note": "ยอดขายและกำไรแข็งแกร่งช่วงโควิด-19 ความต้องการอาหารกระป๋องสูง"
+    },
+    {
+      "year_ad": 2022,
+      "year_be": 2565,
+      "sales_mthb": 155586,
+      "gross_profit_mthb": 27206,
+      "gpm_pct": 17.5,
+      "reported_net_profit_mthb": 7138,
+      "adjusted_net_profit_mthb": 7138,
+      "skipjack_avg_usd_ton": 1665,
+      "note": "รายได้สูงสุดเป็นประวัติการณ์ 155,586 ลบ. แต่ต้นทุนทูน่าและเงินเฟ้อเริ่มกด GPM"
+    },
+    {
+      "year_ad": 2023,
+      "year_be": 2566,
+      "sales_mthb": 136153,
+      "gross_profit_mthb": 23225,
+      "gpm_pct": 17.1,
+      "reported_net_profit_mthb": -13933,
+      "adjusted_net_profit_mthb": 4500,
+      "skipjack_avg_usd_ton": 1705,
+      "note": "บันทึกด้อยค่า Red Lobster ครั้งเดียว ~18,500 ลบ. ส่งผลให้ขาดทุนสุทธิทางบัญชี -13,933 ลบ."
+    },
+    {
+      "year_ad": 2024,
+      "year_be": 2567,
+      "sales_mthb": 138433,
+      "gross_profit_mthb": 25624,
+      "gpm_pct": 18.5,
+      "reported_net_profit_mthb": 4985,
+      "adjusted_net_profit_mthb": 5685,
+      "skipjack_avg_usd_ton": 1429,
+      "note": "ฟื้นตัวหลังถอนทุน Red Lobster, GPM แตะ 18.5% เปิดตัว Strategy 2030"
+    },
+    {
+      "year_ad": 2025,
+      "year_be": 2568,
+      "sales_mthb": 132719,
+      "gross_profit_mthb": 25136,
+      "gpm_pct": 18.9,
+      "reported_net_profit_mthb": 4606,
+      "adjusted_net_profit_mthb": 5508,
+      "skipjack_avg_usd_ton": 1535,
+      "note": "GPM สูงสุดเป็นประวัติการณ์ 18.9% ปริมาณขาย >908,000 ตัน แต่รายได้หดตัว -4.1% YoY จาก FX และแรงกดดันภาษีสหรัฐฯ"
+    }
+  ],
+  "segments_fy2025": [
+    {
+      "code": "ambient",
+      "name_en": "Ambient Seafood",
+      "name_th": "อาหารทะเลแปรรูป (กระป๋อง)",
+      "revenue_2023_mthb": 63900,
+      "revenue_2024_mthb": 68400,
+      "revenue_2025_mthb": 64280,
+      "share_2025_pct": 48.4,
+      "gpm_2025_est_pct": 19.8,
+      "tier": "Core Cash Cow",
+      "key_brands": "Sealect, Chicken of the Sea, John West, Petit Navire",
+      "risk_note": "ผันผวนตามราคาทูน่า Skipjack และภาษีนำเข้าสหรัฐฯ"
+    },
+    {
+      "code": "frozen",
+      "name_en": "Frozen & Chilled Seafood",
+      "name_th": "อาหารทะเลแช่แข็งและแช่เย็น",
+      "revenue_2023_mthb": 47300,
+      "revenue_2024_mthb": 42230,
+      "revenue_2025_mthb": 41150,
+      "share_2025_pct": 31.0,
+      "gpm_2025_est_pct": 12.8,
+      "tier": "Low-Margin Drag",
+      "key_brands": "QF, Chicken of the Sea Frozen, OEM Foodservice",
+      "risk_note": "มาร์จิ้นต่ำสุดในเครือ รายได้ลดต่อเนื่องหลัง Rightsizing ในสหรัฐฯ"
+    },
+    {
+      "code": "petcare",
+      "name_en": "PetCare (i-Tail / ITC)",
+      "name_th": "อาหารสัตว์เลี้ยง (PetCare)",
+      "revenue_2023_mthb": 15000,
+      "revenue_2024_mthb": 18000,
+      "revenue_2025_mthb": 17880,
+      "share_2025_pct": 13.5,
+      "gpm_2025_est_pct": 26.8,
+      "tier": "High-Margin Star",
+      "key_brands": "Bellotta, Marvo, ChangeTer & Global Premium OEM",
+      "risk_note": "มาร์จิ้นสูงสุดในเครือ ~25–30%+ แต่สัดส่วนรายได้ยังแค่ 13.5%"
+    },
+    {
+      "code": "value_added",
+      "name_en": "Value-Added & Others",
+      "name_th": "สินค้าเพิ่มมูลค่าและอื่นๆ",
+      "revenue_2023_mthb": 9953,
+      "revenue_2024_mthb": 9803,
+      "revenue_2025_mthb": 9409,
+      "share_2025_pct": 7.1,
+      "gpm_2025_est_pct": 21.7,
+      "tier": "Growth Frontier",
+      "key_brands": "Marine Ingredients, Ready-to-Eat, Packaging, Zeavita",
+      "risk_note": "มาร์จิ้นสูง ~21–22% แต่ขนาดฐานรายได้ยังเล็กที่สุด (7.1%)"
+    }
+  ],
+  "geography_fy2025": [
+    { "region_en": "United States", "region_th": "สหรัฐอเมริกา", "revenue_mthb": 51150, "share_pct": 38.5, "risk_level": "สูง (US Reciprocal Tariffs & FX)" },
+    { "region_en": "Europe", "region_th": "ยุโรป", "revenue_mthb": 40222, "share_pct": 30.3, "risk_level": "ปานกลาง (ตลาดแบรนด์แข็งแกร่ง)" },
+    { "region_en": "Thailand", "region_th": "ประเทศไทย", "revenue_mthb": 15854, "share_pct": 11.9, "risk_level": "ต่ำ (ฐานแบรนด์ในประเทศ)" },
+    { "region_en": "Japan", "region_th": "ญี่ปุ่น", "revenue_mthb": 6568, "share_pct": 4.9, "risk_level": "ต่ำ–ปานกลาง" },
+    { "region_en": "Other Countries", "region_th": "ประเทศอื่นๆ (เอเชีย/MENA/ฯลฯ)", "revenue_mthb": 18925, "share_pct": 14.3, "risk_level": "โอกาสเติบโตสูง" }
+  ],
+  "kpis": [
+    {
+      "id": "kpi_revenue",
+      "name_th": "รายได้จากการขายรวม",
+      "name_en": "Net Sales Revenue",
+      "baseline_2025": 132719,
+      "unit": "ล้านบาท",
+      "target_3y": 162000,
+      "target_2030": 245000,
+      "status": "warning",
+      "delta_label": "-14.7% จากจุดสูงสุดปี 2565"
+    },
+    {
+      "id": "kpi_gpm",
+      "name_th": "อัตรากำไรขั้นต้น (GPM)",
+      "name_en": "Gross Profit Margin",
+      "baseline_2025": 18.9,
+      "unit": "%",
+      "target_3y": 20.2,
+      "target_2030": 21.0,
+      "status": "positive",
+      "delta_label": "สูงสุดเป็นประวัติการณ์ (+1.8% จากปี 2566)"
+    },
+    {
+      "id": "kpi_high_margin_mix",
+      "name_th": "สัดส่วนธุรกิจมาร์จิ้นสูง (PetCare + Value-Added)",
+      "name_en": "High-Margin Portfolio Share",
+      "baseline_2025": 20.6,
+      "unit": "%",
+      "target_3y": 30.0,
+      "target_2030": 35.0,
+      "status": "warning",
+      "delta_label": "ต้องขยายเพิ่ม +9.4 จุดเปอร์เซ็นต์"
+    },
+    {
+      "id": "kpi_us_concentration",
+      "name_th": "สัดส่วนการพึ่งพาตลาดสหรัฐฯ",
+      "name_en": "US Revenue Concentration",
+      "baseline_2025": 38.5,
+      "unit": "%",
+      "target_3y": 32.0,
+      "target_2030": 30.0,
+      "status": "danger",
+      "delta_label": "สูงกว่าเกณฑ์เสี่ยง (≤ 33%)"
+    }
+  ],
+  "risk_scenarios": [
+    {
+      "id": "baseline",
+      "label_th": "ฐานปี 2568 (Actual Baseline)",
+      "sales_mthb": 132719,
+      "gpm_pct": 18.9,
+      "adj_net_profit_mthb": 5508,
+      "reported_net_profit_mthb": 4606,
+      "impact_summary": "GPM สูงสุด 18.9% แต่รายได้หด -4.1% YoY และ Transformation Cost กดกำไรสุทธิรายงาน ~902 ลบ."
+    },
+    {
+      "id": "scenario_tariff",
+      "label_th": "สถานการณ์เสี่ยงที่ 1: กำแพงภาษีสหรัฐฯ 19% (US Tariff Shock)",
+      "assumptions": "สหรัฐฯ เก็บ Reciprocal Tariff 19% บนสินค้าส่งออกจากไทย (กระทบฐานสหรัฐฯ 51,150 ลบ. โดยส่งผ่านราคาให้ผู้บริโภคได้เพียง ~60%)",
+      "sales_mthb": 127400,
+      "gpm_pct": 17.4,
+      "adj_net_profit_mthb": 3950,
+      "reported_net_profit_mthb": 3100,
+      "gpm_delta_pct": -1.5,
+      "profit_impact_mthb": -1558,
+      "probability": "สูง (High)",
+      "severity": "รุนแรงมาก (Critical)",
+      "impact_summary": "จำลองผลกระทบ: GPM ลดลงราว 1.5% เหลือ 17.4% และกำไรสุทธิปกติลดลงประมาณ 1,558 ลบ. (-28.3%)"
+    },
+    {
+      "id": "scenario_tuna_fx",
+      "label_th": "สถานการณ์เสี่ยงที่ 2: ทูน่าพุ่ง >USD 1,800/ตัน + บาทแข็ง 5%",
+      "assumptions": "ราคาปลาทูน่า Skipjack พุ่ง +20% จากภาวะจับปลาลดลง ควบคู่เงินบาทแข็งค่า 5% กระทบยอดขายส่งออก (>88%)",
+      "sales_mthb": 127800,
+      "gpm_pct": 17.7,
+      "adj_net_profit_mthb": 4320,
+      "reported_net_profit_mthb": 3450,
+      "gpm_delta_pct": -1.2,
+      "profit_impact_mthb": -1188,
+      "probability": "ปานกลาง–สูง (Medium-High)",
+      "severity": "สูง (High)",
+      "impact_summary": "จำลองผลกระทบ: รายได้รูปบาทหดตัว -3.7%, GPM ลดลงราว 1.2% เหลือ 17.7% และกำไรสุทธิปกติลดลง ~1,188 ลบ."
+    }
+  ],
+  "strategic_options": [
+    {
+      "id": "option_1",
+      "name_th": "ทางเลือกที่ 1: ปรับพอร์ตสู่ธุรกิจมาร์จิ้นสูง (High-Margin Portfolio Shift)",
+      "subtitle": "เร่งขยาย PetCare (i-Tail / Project Tailwind) + Value-Added & Functional Nutrition พร้อมลดพึ่งพา Frozen โภคภัณฑ์",
+      "pros": "ยกระดับ GPM โครงสร้างระยะยาว (PetCare ~26.8%, Value-Added ~21.7%), สอดรับเทรนด์ Pet Humanization โลก, ต่อยอด Project Tailwind เป้าเพิ่มกำไร ~1,750 ลบ./ปี",
+      "limitations": "ต้องใช้เวลา R&D สร้างแบรนด์และขยายสายการผลิต 18–36 เดือน; ยังไม่ได้ลดการกระจุกตัวตลาดสหรัฐฯ ในระยะสั้น",
+      "est_cost_3y_mthb": "2,800–3,500 ล้านบาท (CAPEX สายการผลิตพรีเมียม + R&D + การตลาด)",
+      "risk_level": "ปานกลาง (การแข่งขันอาหารสัตว์พรีเมียมและรอบสต็อกคู่ค้า)",
+      "proj_3y_sales_mthb": 154500,
+      "proj_3y_gpm_pct": 20.1,
+      "proj_3y_net_profit_mthb": 7450,
+      "proj_3y_high_margin_pct": 29.5,
+      "proj_3y_us_share_pct": 36.5
+    },
+    {
+      "id": "option_2",
+      "name_th": "ทางเลือกที่ 2: กระจายฐานตลาดและซัพพลายเชน + Cost Reset (Project Sonar)",
+      "subtitle": "ลดสัดส่วนตลาดสหรัฐฯ ขยาย EU / เอเชีย / ตะวันออกกลาง ปรับฐานผลิตเลี่ยงภาษี ควบคู่โครงการลดต้นทุน Project Sonar",
+      "pros": "ป้องกันความเสี่ยง US Tariffs โดยตรง ลดสัดส่วนสหรัฐฯ ต่ำกว่า 33%, สร้างฐานประหยัดต้นทุนถาวรเป้า ~2,600 ลบ./ปี (USD 75M) ผ่าน Project Sonar",
+      "limitations": "มีค่าใช้จ่ายปรับโครงสร้างระยะสั้น (Transformation Costs) กดกำไรปีแรก; ไม่สามารถปลดล็อกเพดาน GPM ของสินค้าโภคภัณฑ์ได้มากเท่า Option 1",
+      "est_cost_3y_mthb": "1,600–2,200 ล้านบาท (ระบบจัดซื้อดิจิทัล + ปรับสายการผลิต + ขยายช่องทางตลาดใหม่)",
+      "risk_level": "ปานกลาง (ความล่าช้าในการปรับองค์กรและกฎระเบียบนำเข้าในตลาดใหม่)",
+      "proj_3y_sales_mthb": 146800,
+      "proj_3y_gpm_pct": 19.5,
+      "proj_3y_net_profit_mthb": 6900,
+      "proj_3y_high_margin_pct": 23.0,
+      "proj_3y_us_share_pct": 31.5
+    },
+    {
+      "id": "recommended_hybrid",
+      "name_th": "กลยุทธ์ที่แนะนำ: Phased Dual-Track (นำด้วย Option 1 ผสานเกราะ Option 2)",
+      "subtitle": "ระยะสั้น (0–12 ด.) ปิดความเสี่ยงภาษีด้วย Project Sonar + ปรับฐานตลาด → ระยะกลาง (13–36 ด.) เร่งสเกล PetCare & Value-Added สู่ 30%",
+      "pros": "ได้ทั้งเกราะกันเสี่ยงภาษีสหรัฐฯ ทันที (ลด US Share เหลือ 32%) และเครื่องยนต์โตมาร์จิ้นสูง (ดัน High-Margin Mix สู่ 30%, GPM 20.2%) พร้อมปูทางสู่ Strategy 2030",
+      "limitations": "ต้องบริหารลำดับความสำคัญของเงินลงทุน (Capital Allocation) อย่างมีวินัยเพื่อไม่ให้ Transformation Cost กระทบกระแสเงินสด",
+      "est_cost_3y_mthb": "3,600–4,200 ล้านบาท (จัดสรรงบแบบแบ่งระยะ โดยใช้กระแสเงินสดจากการประหยัดต้นทุน Sonar มาหนุนลงทุนเฟส 2–3)",
+      "risk_level": "ต่ำ–ปานกลาง (กระจายความเสี่ยงครบทั้งด้านรายได้ ต้นทุน และภูมิศาสตร์)",
+      "proj_3y_sales_mthb": 162000,
+      "proj_3y_gpm_pct": 20.2,
+      "proj_3y_net_profit_mthb": 8350,
+      "proj_3y_high_margin_pct": 30.0,
+      "proj_3y_us_share_pct": 32.0
+    }
+  ]
+}
